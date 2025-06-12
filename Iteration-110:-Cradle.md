@@ -2,7 +2,7 @@
 Cradle is one of many universes under the control of the [[Abidan|The Abidan]]. Inhabitants of this world are capable of using the [[sacred arts|The Sacred Arts]], a form of energy and power manipulation which grants them unique abilities. 
 
 # Geography
-Cradle is an enormous planet that the inhabitants of our story have only explored a small portion of. However, scholars have measured the curvature of the planet and made rough calculations based on land density, gravitational strength, and atmospheric conditions. The current best estimate is that Cradle is home to at least 300 billion souls.
+Cradle is an enormous planet and the inhabitants of our story have only explored a small portion of it. However, scholars have measured the curvature of the planet and made rough calculations based on land density, gravitational strength, and atmospheric conditions. The current best estimate is that Cradle is home to at least 300 billion souls.
 
 ## Continents
 Currently known continents consist of:
