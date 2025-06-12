@@ -10,6 +10,7 @@ Currently known continents consist of:
 * Everwood - A lush continent filled with life and untamed wilderness. It is governed by Emriss Silentborn, Queen of the Everwood Continent and Monarch of Titan's Grove.
 * Iceflower - A frigid domain inhabited primarily by sacred artists on ice paths.
 * Rosegold - Governed by Emperor and Monarch Reigan Shen who took control after the death of his long time rival in the aftermath of the Dread War.
+* Ninecloud - Home of the Ninecloud Court and governed by Sha Miara, Monarch of the Ninecloud continent.
 
 # History
 ## The Dread War
