@@ -2,7 +2,7 @@
 Information in [[Sacred Arts|The Sacred Arts]] page will be important to understanding this page.
 
 # Madra/Vital Aura Aspects
-Aspects replace the damage type mechanic in DnD. Each damage type is resistant or vulnerable to one other type. A list of all aspects is provided below:
+The "aspects" mechanic augments the damage type mechanic in DnD. Each aspect is resistant or vulnerable to two other types. A list of all aspects is provided below:
 * Blade
 * Blood
 * Bow
@@ -31,9 +31,7 @@ Aspects replace the damage type mechanic in DnD. Each damage type is resistant o
 * Wind
 
 # Class: Sacred Artist
-
 ## Mechanics
-
 ### Level
 Instead of level 1-20, sacred artists have [[Advancements]]. Rank/Advancement/Level could all refer to Advancement instead of the DnD level. The names of each rank are given in the table below.
 
@@ -53,16 +51,12 @@ Instead of level 1-20, sacred artists have [[Advancements]]. Rank/Advancement/Le
 | Monarch             | 12       | 23                         |
 | Ascendant 1-5       | 13       | 24-29                      |
 | Judge               | 14       | 30                         |
-
 ### Ambition
 Ambition trait replaces the Charisma trait for Sacred Artists.
-
-
 ### Madra Density
 Madra density is the alternate leveling mechanic for Sacred Artists. At levels 1, 2, and 4, Sacred Artists gain access to a new cycling technique based on their level and path. A Sacred Artist's cycling technique determines how much madra density increases during a long rest, among other things. 
 
 Madra density resets to zero after gaining advancement, but target madra density is additive.
-
 ## Techniques
 Techniques replace spells in DnD.
 
@@ -86,8 +80,6 @@ Base technique slots per level:
 | 12    |     |     |     |     |     |     |     |     | 5   | 5   | 3   | 1   |
 | 13    |     |     |     |     |     |     |     |     | 5   | 5   | 5   | 1-5 |
 | 14    |     |     |     |     |     |     |     |     |     |     |     | 20  |
-
-
 ### Path
 Starting at 3rd level, you gain access to a choice of paths (subclasses). You can learn techniques (spells) from your path via books, scrolls, dream tablets, or someone teaching you. There is no need to prepare the spells, they are always ready once learned.
 ## Augments
@@ -132,7 +124,6 @@ Spend 1 soulfire to roll the **damage** of an ability with advantage.
 Starting at Underlord, you gain soul space inventory slots. Items can be retrieved and stowed with a free object interaction.
 ### Will
 Upon manifesting an Icon, a sacred artist gains points of Will. Each point of Will can be used to speak a truth into existence. The ruling of this is entirely up to the DM. Will points are regained on long rest.
-
 ## Class Features
 ### Unarmored Defense
 Beginning at Foundation level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your dexterity modifier + your Wisdom modifier
