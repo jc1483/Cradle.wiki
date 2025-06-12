@@ -12,4 +12,4 @@ The Dreadgods consist of four beasts, all with unique abilities, personalities, 
 Dreadgods always want more power. They’re never satisfied, always craving: they cycle hunger aura into hunger madra.
 
 # History
-Many have attempted to end the reign of the Dreadgods, but no solutions have been found. The [[Dread War|Cradle History]] was a powerful reminder of just how enduring these foes are. Many have gone in search of insights within the [[Labyrinth|Cradle Geograpy]].
+Many have attempted to end the reign of the Dreadgods, but no solutions have been found. The [[Dread War|Cradle History]] was a powerful reminder of just how enduring these foes are. Many have gone in search of insights within the [[Labyrinth|Iteration 110: Cradle]].
