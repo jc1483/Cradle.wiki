@@ -4,7 +4,6 @@ Here you will find useful information about the world and characters in Cradle.
 
 ### Suggested Topics:
 
-* World History
-* Magic System
-* Important Characters
-* Current Events
+* [[World History|The World]]
+* [[Magic System|The Sacred Arts]]
+* [[Current Events|Iteration 110: Cradle]]
