@@ -95,12 +95,12 @@ You may spend 1 soulfire to control vital aura in your surroundings to various e
 | Aura        | Effect                                                                                      |
 | ----------- | ------------------------------------------------------------------------------------------- |
 | Blade       | Control a sword or spear within 60 ft. (Can make weapon attacks)                            |
-| Blood       | Give a target within 60 ft. 2 levels of exhaustion.                                         |
+| Blood       | Give a target within 60 ft. exhaustion level 2                                         |
 | Bow         | Give a target within 60 ft. advantage on ranged attacks.                                    |
 | Cloud       | Gain flight with speed equal to your normal speed.                                          |
 | Crown       | Give a target within 60 ft. advantage on Ambition and Intelligence checks.                  |
 | Death       | Stabilize a target within 60 ft and give it advantage on death saving throws.               |
-| Destruction | Disintegrate any inanimate matter inside a 1ft x 1ft cube within 60 ft.                     |
+| Destruction | Disintegrate any inanimate and non-spiritual matter smaller than a 1ft x 1ft cube within 60 ft.                     |
 | Dragon      | Give a target within 60 ft. advantage on Strength and Constitution checks.                  |
 | Dream       | Give chosen targets within 60 ft. disadvantage on perception checks.                        |
 | Fire        | Light or extinguish chosen fire(s) within 60 ft.                                            |
@@ -108,7 +108,7 @@ You may spend 1 soulfire to control vital aura in your surroundings to various e
 | Hammer      | Increase soulsmithing proficiency by 1.                                                     |
 | Hunger      | Refresh a chosen spell slot.                                                                |
 | Ice         | Grapple a target within 60 ft.                                                              |
-| Life        | Heal a target within 60 ft. by 1d10.                                                        |
+| Life        | Heal a target within 60 ft. by 2d10.                                                        |
 | Light       | Light surroundings within 120 ft as if they were in full daylight.                          |
 | Poison      | Cleanse a target within 60 ft. of poison and paralysis.                                     |
 | Pure        | Cleanse a target within 60 ft. of charmed, stunned, and frightened.                         |
