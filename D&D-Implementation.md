@@ -142,3 +142,6 @@ Beginning at LowGold, you can attack twice, instead of once, whenever you take t
 Upon reaching Monarch, when you roll for initiative and have no soulfire points remaining, you regain 4 soulfire points.
 ### Perfect Will
 Upon reaching Ascendant, when you roll for initiative and have no will points remaining, you regain 4 will points.
+# Character Sheet
+A sample character sheet is given below:
+[Sacred Artist Character Sheet 5e.pdf](https://github.com/user-attachments/files/20715998/Sacred.Artist.Character.Sheet.5e.pdf)
