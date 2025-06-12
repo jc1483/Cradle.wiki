@@ -33,7 +33,7 @@ The "aspects" mechanic augments the damage type mechanic in DnD. Each aspect is 
 # Class: Sacred Artist
 ## Mechanics
 ### Level
-Instead of level 1-20, sacred artists have [[Advancements]]. Rank/Advancement/Level could all refer to Advancement instead of the DnD level. The names of each rank are given in the table below.
+Instead of level 1-20, sacred artists have Advancements. Rank/Advancement/Level could all refer to Advancement instead of the DnD level. The names of each rank are given in the table below.
 
 | Name of Advancement | Rank No. | DnD rough level equivalent |
 | ------------------- | -------- | -------------------------- |
