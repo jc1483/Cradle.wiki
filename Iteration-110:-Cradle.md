@@ -4,6 +4,7 @@ Cradle is one of many universes under the control of the [[Abidan|The Abidan]]. 
 # Geography
 Cradle is an enormous planet and the inhabitants of our story have only explored a small portion of it. However, scholars have measured the curvature of the planet and made rough calculations based on land density, gravitational strength, and atmospheric conditions. The current best estimate is that Cradle is home to at least 300 billion souls.
 
+
 ## Continents
 Currently known continents consist of:
 * Ashwind - The eastern half of the continent is home to Monarch Seshethkunaaz and his Dragon Realm. The western half is home to Monarch Akura Malice and her vassals: the Blackflame Empire, the Seishen Kingdom, Sky's Edge, the Wastelanders, etc.
@@ -11,6 +12,7 @@ Currently known continents consist of:
 * Iceflower - A frigid domain inhabited primarily by sacred artists on ice paths.
 * Rosegold - Governed by Emperor and Monarch Reigan Shen who took control after the death of his long time rival in the aftermath of the Dread War.
 * Ninecloud - Home of the Ninecloud Court and governed by Sha Miara, Monarch of the Ninecloud continent.
+![Cradle_small](https://github.com/user-attachments/assets/92fff957-c1ef-40a4-89b8-568eb6776a32)
 
 # History
 ## The Dread War
