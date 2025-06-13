@@ -66,6 +66,7 @@ An Iron body is the focal point of a sacred artist’s advancement to the Iron s
 There are different Iron bodies that a sacred artist can attain dependent on their training before advancing to Iron. If a sacred artist conducts no special training they end up with a base form Iron body.
 
 # Soulsmithing
+More detailed mechanical information on Soulsmithing can be found [[here|Soulsmithing]].
 A Soulsmith makes constructs, using some kind of base materials, their own madra, bindings (techniques) from Remnants, and possibly Scripts. To be a good soulsmith one must have either pure madra — which can work with anything — or a compatible madra, because a soulsmith forges his/her own madra into the work.
 
 The most essential tool for soulsmithing is a drudge — a constructed assistant with knowledge of madra and aura, etc. The more the drudge knows, the better chance for success. Every soulsmith has one. 
