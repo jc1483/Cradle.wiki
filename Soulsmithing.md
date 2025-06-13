@@ -2,6 +2,7 @@
 A diegetic description of soulsmithing can be found on the [[sacred arts|The Sacred Arts]] page.
 
 Soulsmithing is the mechanic by which a player may craft constructs. This may occur during the light rest portion of a long or short rest, but will be accounted for time-wise at half-efficiency. The base DC for a craft is 5 when the desired construct is below your level, 10 when it is equal, and 15 when it is one level above (maximum). On a failed craft, if the roll result was 5 or less below the DC, the base materials are lost. If the roll result was 10 or less below the DC, any bindings are lost as well and the player receives a "Failed Craft" inventory item. If the roll result is lower than 10 below the DC, all materials and bindings are lost and the player does not receive a "Failed Craft" item.
+
 <img width="180" alt="Screenshot 2025-06-13 135515" src="https://github.com/user-attachments/assets/706b0007-51d7-45d2-969e-ec1c716f9abe" />
 
 
