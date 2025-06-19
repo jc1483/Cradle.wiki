@@ -8,7 +8,7 @@ Cradle is an enormous planet and the inhabitants of our story have only explored
 ## Continents
 ![Cradle_small](https://github.com/user-attachments/assets/92fff957-c1ef-40a4-89b8-568eb6776a32)
 Currently known continents consist of:
-* Ashwind - The eastern half of the continent is home to Monarch Seshethkunaaz and his Dragon Realm. The western half is home to Monarch Akura Malice and her vassals: the Blackflame Empire, the Seishen Kingdom, Sky's Edge, the Wastelanders, etc.
+* [[Ashwind|Ashwind]] - The eastern half of the continent is home to Monarch Seshethkunaaz and his Dragon Realm. The western half is home to Monarch Akura Malice and her vassals: the Blackflame Empire, the Seishen Kingdom, Sky's Edge, the Wastelanders, etc.
 ![Ashwind_small](https://github.com/user-attachments/assets/1f3ff137-7018-4e71-8f8c-bea5313ffd95)
 * Everwood - A lush continent filled with life and untamed wilderness. It is governed by Emriss Silentborn, Queen of the Everwood Continent and Monarch of Titan's Grove.
 ![Everwood_small](https://github.com/user-attachments/assets/98100c50-7840-4948-971b-975595de3003)
