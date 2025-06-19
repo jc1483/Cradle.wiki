@@ -1,6 +1,9 @@
 # Overview
 The Ashwind Continent, including the Blackflame Empire, has been ruled by various factions across history. This page summarizes the history of the various factions, up through current times. It includes the ancient extinct black dragons, the Dread War, the decimated Blackflame Clan, the upstart Gold Dragons, the valiant Akura Clan, and the current Blackflame Empire governance under the responsible Naru Clan.
 
+# Geography
+![Ashwind_small](https://github.com/user-attachments/assets/1f3ff137-7018-4e71-8f8c-bea5313ffd95)
+
 # History
 ## Ancient Blackflame
 The Blackflame Empire was founded by dragons. This is the original ancient Blackflame Empire.
